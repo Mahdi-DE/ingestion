@@ -145,3 +145,11 @@ if __name__ == "__main__":
     payload = fetch(args.start_date, args.end_date)
     store_raw(payload, args.start_date, args.end_date)
     store_structured(payload)
+
+
+
+# DO UPDATE SET
+#     obs_value = EXCLUDED.obs_value,
+#     ingested_at = NOW()
+# WHERE ecb_fx_structured.obs_value
+#     IS DISTINCT FROM EXCLUDED.obs_value
